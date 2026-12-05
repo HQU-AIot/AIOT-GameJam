@@ -1,0 +1,6 @@
+# 运行游戏只需要 pygame-ce（pygame 社区版）
+pygame-ce>=2.5.0
+
+# 说明：
+#   pygame-ce 与 pygame 的 API 兼容，但 pygame-ce 维护更活跃、对 Python 3.12+ 支持更好。
+#   两个包不能同时安装：pip uninstall pygame 之后再装 pygame-ce。
