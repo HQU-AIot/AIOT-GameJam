@@ -13,6 +13,15 @@
 
 *CREATE · CODE · PLAY*
 
+<br>
+
+[![AIOT Arcade](https://img.shields.io/badge/AIOT_ARCADE-进入游戏展厅-7C3AED?style=for-the-badge&logo=gamejolt&logoColor=white)](https://hqu-aiot.github.io/AIOT-GameJam/)
+
+探索历届优秀游戏作品 · 观看游戏演示 · 了解开发故事
+
+<br>
+
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
