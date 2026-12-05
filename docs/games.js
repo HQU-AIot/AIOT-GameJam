@@ -17,4 +17,4 @@ const games=[
     path: 'GameJam-01/黄乾睿/推炸弹/推炸弹/',
     description: '基于 C++ 开发的推炸弹游戏项目，获得第一届 AIOT Game Jam 优良成果。'
 }
-
+];
