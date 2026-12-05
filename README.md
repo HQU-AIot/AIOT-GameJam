@@ -44,45 +44,55 @@ AIOT Game Jam 是由华侨大学 AIOT 社团 AI 视觉及算法部
 还是已经拥有丰富的开发经验，
 每一份创意都值得被认真对待。
 
+
 ## 🏆 Hall of Fame · 荣誉展厅
 
 ### 第一届 AIOT Game Jam · 2026
 
-> 开发周期：2026.11.06 — 2026.11.19
+> 📅 开发周期：2026.11.06 — 2026.11.19
+>
+> 🎮 收录作品：6 个
+>
+> 👥 开发成员：9 人
 
-| 奖项 | 游戏名称 | 开发成员 | 技术栈 | 项目 |
-| :---: | :---: | :---: | :---: | :---: |
-| 🏆 最优秀成果 | 待填写 | 待填写 | 待填写 | [查看作品](./GameJam-01/Game-01/) |
-| 🏅 优秀成果 | 待填写 | 待填写 | 待填写 | [查看作品](./GameJam-01/Game-02/) |
+| 游戏作品 | 开发成员 | 开发语言 | 项目入口 |
+| :--- | :--- | :---: | :---: |
+| ⭕ 井字棋 | 张晴晴 | Python | [查看作品](./GameJam-01/GameJam_井字棋_张晴晴/) |
+| 💣 深空扫雷 | 杨若尘 | C++ | [查看作品](./GameJam-01/GameJam_深空扫雷_杨若尘/) |
+| 🐍 贪吃蛇 | 李艳梅、李祯珍 | Python | [查看作品](./GameJam-01/李艳梅和李祯珍/贪吃蛇参赛/) |
+| 🏰 塔防 | 苏跃钧、胡泽涛 | Python | [查看作品](./GameJam-01/苏跃钧和胡泽涛/塔防v4/) |
+| 🐍 贪吃蛇 | 陈宏彬、康明轩 | Python | [查看作品](./GameJam-01/陈宏彬和康明轩/贪吃蛇/) |
+| 💥 推炸弹 | 黄乾睿 | 待确认 | [查看作品](./GameJam-01/黄乾睿/推炸弹/推炸弹/) |
+
+[📂 查看第一届 Game Jam 完整活动档案](./GameJam-01/)
+
 
 ### 🎬 作品展示
 
-<!-- 上传实际游戏截图后取消注释 -->
 
-<!--
+<h2>🎬 Game Gallery · 作品展示</h2>
+
 <table>
-<tr>
-<td width="50%" align="center">
-
-<img src="./GameJam-01/Game-01/screenshots/preview.png" width="100%">
-
-**🏆 游戏名称**
-
-[查看源码及项目介绍](./GameJam-01/Game-01/)
-
-</td>
-<td width="50%" align="center">
-
-<img src="./GameJam-01/Game-02/screenshots/preview.png" width="100%">
-
-**🏅 游戏名称**
-
-[查看源码及项目介绍](./GameJam-01/Game-02/)
-
-</td>
-</tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="./GameJam-01/GameJam_井字棋_张晴晴/">
+        <img src="./GameJam-01/GameJam_井字棋_张晴晴/screenshots/01_初始界面.png" width="100%" alt="井字棋">
+      </a>
+      <h3>⭕ 井字棋</h3>
+      <p>开发成员：张晴晴</p>
+      <a href="./GameJam-01/GameJam_井字棋_张晴晴/">查看项目源码</a>
+    </td>
+    <td width="50%" align="center">
+      <a href="./GameJam-01/陈宏彬和康明轩/贪吃蛇/">
+        <img src="./GameJam-01/陈宏彬和康明轩/贪吃蛇/screenshots/01_main_menu.png" width="100%" alt="贪吃蛇">
+      </a>
+      <h3>🐍 贪吃蛇</h3>
+      <p>开发成员：陈宏彬、康明轩</p>
+      <a href="./GameJam-01/陈宏彬和康明轩/贪吃蛇/">查看项目源码</a>
+    </td>
+  </tr>
 </table>
--->
+
 
 ## 📅 历届活动
 
