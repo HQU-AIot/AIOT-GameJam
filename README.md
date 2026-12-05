@@ -18,12 +18,6 @@
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![GameJam](https://img.shields.io/badge/Game%20Jam-AIOT-8B5CF6?style=flat-square)
 
-![Edition](https://img.shields.io/badge/Edition-01-8B5CF6?style=for-the-badge)
-![Games](https://img.shields.io/badge/Games-06-2563EB?style=for-the-badge)
-![Developers](https://img.shields.io/badge/Developers-09-059669?style=for-the-badge)
-![Status](https://img.shields.io/badge/Season_01-Completed-orange?style=for-the-badge)
-
-
 [关于活动](#-关于-game-jam) |
 [荣誉展厅](#-hall-of-fame--荣誉展厅) |
 [历届活动](#-历届活动) |
