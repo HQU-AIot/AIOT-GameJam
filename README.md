@@ -1,4 +1,8 @@
 
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:654EA3,100:EAafc8&height=230&section=header&text=AIOT%20GAME%20JAM&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=CREATE%20%20CODE%20%20PLAY&descAlignY=65" width="100%" alt="AIOT Game Jam">
+</p>
+
 <div align="center">
 
 # 🎮 AIOT Game Jam
